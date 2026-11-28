@@ -42,7 +42,7 @@ Here are the valid pool posts from `@makefunai` along with their corresponding d
 
 ---
 
-## The 6 Submitted Posts
+## The 9 Submitted Posts
 
 | Our Post URL | Quoted/Replied @makefunai Pool Post | Pool Post Topic |
 |---|---|---|
@@ -52,6 +52,9 @@ Here are the valid pool posts from `@makefunai` along with their corresponding d
 | [https://x.com/ashburtonnnn/status/2126516264109785142](https://x.com/ashburtonnnn/status/2126516264109785142) | [https://x.com/makefunai/status/2126452361350554063](https://x.com/makefunai/status/2126452361350554063) | Thankful leaderboard |
 | [https://x.com/ashburtonnnn/status/2126515917547090372](https://x.com/ashburtonnnn/status/2126515917547090372) | [https://x.com/makefunai/status/2126464135495922069](https://x.com/makefunai/status/2126464135495922069) | Black Friday deals |
 | [https://x.com/ashburtonnnn/status/2126518127416770564](https://x.com/ashburtonnnn/status/2126518127416770564) | [https://x.com/makefunai/status/2125971754229125302](https://x.com/makefunai/status/2125971754229125302) | MADE WITH AI: Vugola 11.2K MRR |
+| [https://x.com/ashburtonnnn/status/2126524393144864845](https://x.com/ashburtonnnn/status/2126524393144864845) | [https://x.com/makefunai/status/2126432152283685223](https://x.com/makefunai/status/2126432152283685223) | P vs NP desk |
+| [https://x.com/ashburtonnnn/status/2126525041617809498](https://x.com/ashburtonnnn/status/2126525041617809498) | [https://x.com/makefunai/status/2126422187372425439](https://x.com/makefunai/status/2126422187372425439) | Make Minecraft $1,000, short version |
+| [https://x.com/ashburtonnnn/status/2126525505042288854](https://x.com/ashburtonnnn/status/2126525505042288854) | [https://x.com/makefunai/status/2126334166363168899](https://x.com/makefunai/status/2126334166363168899) | GeoSports $40K/month, MADE WITH AI |
 
 ---
 
