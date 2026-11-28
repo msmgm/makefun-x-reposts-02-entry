@@ -42,7 +42,7 @@ Here are the valid pool posts from `@makefunai` along with their corresponding d
 
 ---
 
-## The 9 Submitted Posts
+## The 11 Submitted Posts
 
 | Our Post URL | Quoted/Replied @makefunai Pool Post | Pool Post Topic |
 |---|---|---|
@@ -55,6 +55,8 @@ Here are the valid pool posts from `@makefunai` along with their corresponding d
 | [https://x.com/ashburtonnnn/status/2126524393144864845](https://x.com/ashburtonnnn/status/2126524393144864845) | [https://x.com/makefunai/status/2126432152283685223](https://x.com/makefunai/status/2126432152283685223) | P vs NP desk |
 | [https://x.com/ashburtonnnn/status/2126525041617809498](https://x.com/ashburtonnnn/status/2126525041617809498) | [https://x.com/makefunai/status/2126422187372425439](https://x.com/makefunai/status/2126422187372425439) | Make Minecraft $1,000, short version |
 | [https://x.com/ashburtonnnn/status/2126525505042288854](https://x.com/ashburtonnnn/status/2126525505042288854) | [https://x.com/makefunai/status/2126334166363168899](https://x.com/makefunai/status/2126334166363168899) | GeoSports $40K/month, MADE WITH AI |
+| [https://x.com/ashburtonnnn/status/2126532127017804265](https://x.com/ashburtonnnn/status/2126532127017804265) | [https://x.com/makefunai/status/2126464138864152907](https://x.com/makefunai/status/2126464138864152907) | Deal finder bounty ($250 across 20 places) |
+| [https://x.com/ashburtonnnn/status/2126532274225344869](https://x.com/ashburtonnnn/status/2126532274225344869) | [https://x.com/makefunai/status/2126432156876771603](https://x.com/makefunai/status/2126432156876771603) | pvsnp repo (P vs NP, Lean 4) |
 
 ---
 
