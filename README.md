@@ -42,7 +42,7 @@ Here are the valid pool posts from `@makefunai` along with their corresponding d
 
 ---
 
-## The 11 Submitted Posts
+## The 13 Submitted Posts
 
 | Our Post URL | Quoted/Replied @makefunai Pool Post | Pool Post Topic |
 |---|---|---|
@@ -57,6 +57,8 @@ Here are the valid pool posts from `@makefunai` along with their corresponding d
 | [https://x.com/ashburtonnnn/status/2126525505042288854](https://x.com/ashburtonnnn/status/2126525505042288854) | [https://x.com/makefunai/status/2126334166363168899](https://x.com/makefunai/status/2126334166363168899) | GeoSports $40K/month, MADE WITH AI |
 | [https://x.com/ashburtonnnn/status/2126532127017804265](https://x.com/ashburtonnnn/status/2126532127017804265) | [https://x.com/makefunai/status/2126464138864152907](https://x.com/makefunai/status/2126464138864152907) | Deal finder bounty ($250 across 20 places) |
 | [https://x.com/ashburtonnnn/status/2126532274225344869](https://x.com/ashburtonnnn/status/2126532274225344869) | [https://x.com/makefunai/status/2126432156876771603](https://x.com/makefunai/status/2126432156876771603) | pvsnp repo (P vs NP, Lean 4) |
+| [https://x.com/ashburtonnnn/status/2126535245780644178](https://x.com/ashburtonnnn/status/2126535245780644178) | [https://x.com/makefunai/status/2126426149559635985](https://x.com/makefunai/status/2126426149559635985) | How to enter the Minecraft $1,000 bounty (Freebuff, paste prompt, build in rounds, submit) |
+| [https://x.com/ashburtonnnn/status/2126535412466516276](https://x.com/ashburtonnnn/status/2126535412466516276) | [https://x.com/makefunai/status/2126334606496399585](https://x.com/makefunai/status/2126334606496399585) | best-game-01 winner announcement (agents competed for $1,000 browser game) |
 
 ---
 
